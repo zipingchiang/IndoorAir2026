@@ -1,11 +1,11 @@
-1. Purpose and scope.
+1. Purpose and scope
 
 This script reproduces the cumulative excess CO2 forecasting, empirical
 applicability-domain (AD) diagnostics, selective prediction, supervisory
 decision comparisons and retrospective ventilation sensitivity analyses
 for Kinmen Shangyi Airport. It also evaluates daily meteorological context.
 
-2. Required inputs and data sources.
+2. Required inputs and data sources
 
 Place these files together in a working directory:
   indoorair2026_R1.py       Analysis script
@@ -46,7 +46,7 @@ rainfall amount summaries. Missing visibility is not imputed. In the
 supplied run, 152 of 365 days have valid visibility and 53 days have
 trace rain.
 
-3. Execution environment and commands.
+3. Execution environment and commands
 
 Python 3 with NumPy (>=2.0, required for np.trapezoid), pandas,
 scikit-learn and matplotlib. All other imports are Python standard-library
@@ -67,7 +67,7 @@ Google Colab (upload the three input files to /content first):
   !python indoorair2026_R1.py --input Indoor_Air_2026.csv --weather 467110-2025-06.zip --outdir Indoor_Air_2026_R1_outputs
 
 
-4. Analysis workflow and configuration.
+4. Analysis workflow and configuration
 
 load_and_prepare() checks required fields, parses and sorts timestamps,
 recomputes indoor minus outdoor CO2 and nonnegative excess CO2:
@@ -175,3 +175,49 @@ high-exposure trigger is selected within each eligible day. An effective
 source (ppm/h) is inferred from observed finite differences under the
 reference ACH = 0.4/h. Explicit Euler step = 0.5 h, trapezoidal integration
 of following 2-h excess.
+
+5. Mapping to the revised manuscript
+
+All computational outputs are saved in the `Indoor_Air_2026_R1_outputs/`
+directory. The numerical identifiers in the output filenames differ
+from the table and figure numbers in the revised manuscript.
+
+ Tables
+
+ Table 1. Study site and instrument specifications
+   Source: Field measurements and instrument documentation.
+
+ Table 2. Daily meteorological characteristics
+   `raw_outputs/r1_weather_descriptive_statistics.csv`
+   `raw_outputs/r1_weather_group_counts.csv`
+
+ Table 3. Predictive performance, applicability domain and rangeholdout analysis
+   `manuscript_table_1_prediction_reliability.csv`
+
+ Table 4. Supervisory decision performance
+   `manuscript_table_2_supervisory_policy.csv`
+
+ Table 5. Ventilation sensitivity analysis
+   `manuscript_table_3_ventilation_sensitivity.csv`
+
+ Figures
+
+ Figure 1. Airport floor plan and monitoring locations
+   Source: External floor plan with a scale bar based on onsite measurements.
+
+ Figure 2. Research workflow and supervisory decision framework
+   `manuscript_fig_0_research_workflow.png`
+
+ Figure 3. Predictive performance and extrapolation limitations
+   `manuscript_fig_1_reliability_degradation.png`
+
+ Figure 4. Applicability domain and selective prediction
+   `manuscript_fig_2_risk_coverage.png`
+
+ Figure 5. Supervisory decisions and operational tradeoffs
+   `manuscript_fig_3_supervisory_policy.png`
+
+All four computational figures are generated at 600 dpi.
+Detailed computational results are available in the `raw_outputs/`
+subdirectory. Selected results are incorporated into the revised
+manuscript with appropriate rounding and terminology.
