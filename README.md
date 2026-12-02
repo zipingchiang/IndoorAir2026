@@ -1,10 +1,12 @@
-1. Purpose and scope
+1. Purpose and scope.
+
 This script reproduces the cumulative excess CO2 forecasting, empirical
 applicability-domain (AD) diagnostics, selective prediction, supervisory
 decision comparisons and retrospective ventilation sensitivity analyses
 for Kinmen Shangyi Airport. It also evaluates daily meteorological context.
 
-2. Required inputs and data sources
+2. Required inputs and data sources.
+
 Place these files together in a working directory:
   indoorair2026_R1.py       Analysis script
   Indoor_Air_2026.csv       Annual monitoring and operational dataset
@@ -44,7 +46,8 @@ rainfall amount summaries. Missing visibility is not imputed. In the
 supplied run, 152 of 365 days have valid visibility and 53 days have
 trace rain.
 
-3. Execution environment and commands
+3. Execution environment and commands.
+
 Python 3 with NumPy (>=2.0, required for np.trapezoid), pandas,
 scikit-learn and matplotlib. All other imports are Python standard-library
 modules. No GPU, generative AI API or network connection is required for
