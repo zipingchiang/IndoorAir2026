@@ -202,11 +202,11 @@ from the table and figure numbers in the revised manuscript.
 
  Figures
 
- Figure 1. Airport floor plan and monitoring locations
-   Source: External floor plan with a scale bar based on onsite measurements.
+ Figure 1. Research workflow and supervisory decision framework
+  manuscript_fig_0_research_workflow.png
 
- Figure 2. Research workflow and supervisory decision framework
-   `manuscript_fig_0_research_workflow.png`
+ Figure 2. Airport floor plan and monitoring locations
+  Source: Official airport floor plan with a scale bar based on on-site measurements.
 
  Figure 3. Predictive performance and extrapolation limitations
    `manuscript_fig_1_reliability_degradation.png`
