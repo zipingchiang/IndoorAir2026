@@ -67,7 +67,8 @@ Google Colab (upload the three input files to /content first):
   !python indoorair2026_R1.py --input Indoor_Air_2026.csv --weather 467110-2025-06.zip --outdir Indoor_Air_2026_R1_outputs
 
 
-4. Analysis workflow and configuration
+4. Analysis workflow and configuration.
+
 load_and_prepare() checks required fields, parses and sorts timestamps,
 recomputes indoor minus outdoor CO2 and nonnegative excess CO2:
   delta_C(t) = max(C_in(t) - C_out(t), 0).
